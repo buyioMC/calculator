@@ -21,7 +21,7 @@ rlwrap ./main # Run with move, history, etc., need readline
 2.718281828459045
 > 
 ```
-## Variable
+## Variables
 Assignment is also an expression, so you can perform chained assignments.
 ```text
 > a=b=c=1
@@ -41,7 +41,7 @@ If an existing value is assigned a new value, the program will warn.
 Warning: Overwrite old value: 1
 2
 ```
-## Function
+## Functions
 Since the trigonometric functions in rust is in radians, we use `rad()` to wrap degrees.
 Minor errors may arise during calculations; do not be alarmed if some results appear incorrect.
 ```text
