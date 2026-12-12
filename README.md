@@ -19,7 +19,6 @@ rlwrap ./main # Run with move, history, etc., need readline
 3.141592653589793
 > e
 2.718281828459045
-> 
 ```
 ## Variables
 Assignment is also an expression, so you can perform chained assignments.
