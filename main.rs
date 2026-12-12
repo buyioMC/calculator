@@ -48,7 +48,7 @@ impl Lexer {
             match c {
                 b'0'..=b'9' => {
                     let start = self.pos - 1;
-                    while let Some(b'0'..b'9' | b'.') = self.peek() {
+                    while let Some(b'0'..=b'9' | b'.') = self.peek() {
                         self.advance();
                     }
                     let end = self.pos;
